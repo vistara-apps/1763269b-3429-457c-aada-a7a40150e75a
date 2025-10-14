@@ -1,0 +1,16 @@
+{
+  "frame": {
+    "name": "Social Token Launchpad",
+    "version": "next",
+    "iconUrl": "https://socialtokenlaunchpad.app/icon.png",
+    "homeUrl": "https://socialtokenlaunchpad.app/",
+    "splashImageUrl": "https://socialtokenlaunchpad.app/splash.png",
+    "splashBackgroundColor": "#0A0A0A",
+    "webhookUrl": "https://api.socialtokenlaunchpad.app/farcaster-webhook"
+  },
+  "accountAssociation": {
+    "header": "Connect your Farcaster identity to the Social Token Launchpad to manage your tokens and community.",
+    "payload": "",
+    "signature": ""
+  }
+}
