@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "Farcaster Social Token Launchpad",
+    "subtitle": "Built with Zara",
+    "description": "Farcaster Social Token Launchpad is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://app-0150e75a-gvzq.vercel.app",
+    "splashImageUrl": "https://app-0150e75a-gvzq.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://app-0150e75a-gvzq.vercel.app/image.png",
+    "tagline": "Farcaster Social Token Launchpad",
+    "screenshotUrls": [
+      "https://app-0150e75a-gvzq.vercel.app/screenshot.png",
+      "https://app-0150e75a-gvzq.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://app-0150e75a-gvzq.vercel.app/api/webhook"
+  }
+}
